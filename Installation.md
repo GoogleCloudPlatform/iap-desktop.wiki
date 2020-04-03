@@ -23,16 +23,25 @@ To install IAP Desktop, follow these steps:
 
 1. Double-click the downloaded installer package
 1. Follow the instructions of the installer. Once you reach the 
-   **Completed IAP Desktop Setup Wizard** step, click **Finish** to launch IAP Desktop.
+   **Completed IAP Desktop Setup Wizard** step, click **Finish** to launch IAP Desktop:
+
+   ![MSI](images/02-installer.png)
 
 1. Because this is the first time you use IAP Desktop, you are prompted to sign in.
+
+   ![Sign in](images/03-signin.png)
 
 1. Click **Sign in with Google** and follow the instructions in the browser. 
 1. In the **Add project** dialog, type the name or ID of a Google Cloud project that contains
    Windows VM instances, then click **OK**.
 
+   ![Select project](images/04-pick-project.png)
+
 1. Notice that the project and all Windows VM instances are added to the **Project Explorer**
-   window.
+   window:
+
+   ![Select project](images/05-explorer.png)
+
 
 This completes the installation of IAP Desktop. 
 
