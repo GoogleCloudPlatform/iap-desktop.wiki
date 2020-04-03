@@ -1,0 +1,39 @@
+# Installation
+
+## Prerequisites
+
+To install IAP Desktop, you'll need:
+
+* Windows 8 or higher 
+* No admin rights 
+
+On Windows Server, you'll need:
+
+* Windows Server 2012 or higher
+* Admin rights (Windows Server diables per-user installations by the default)
+
+To use IAP Desktopn, you'll need:
+
+* A Google Cloud project
+* Internet access (at least to Google APIs), either directly, via NAT, or proxy
+
+## Installation
+
+To install IAP Desktop, follow these steps:
+
+1. Double-click the downloaded installer package
+1. Follow the instructions of the installer. Once you reach the 
+   **Completed IAP Desktop Setup Wizard** step, click **Finish** to launch IAP Desktop.
+
+1. Because this is the first time you use IAP Desktop, you are prompted to sign in.
+
+1. Click **Sign in with Google** and follow the instructions in the browser. 
+1. In the **Add project** dialog, type the name or ID of a Google Cloud project that contains
+   Windows VM instances, then click **OK**.
+
+1. Notice that the project and all Windows VM instances are added to the **Project Explorer**
+   window.
+
+This completes the installation of IAP Desktop. 
+
+<!-- Next, learn how to [configure Identity-Aware-Proxy access to your project](IAP-Setup).-->
