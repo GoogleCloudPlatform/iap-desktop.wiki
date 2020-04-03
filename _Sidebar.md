@@ -1,3 +1,5 @@
+[Home](Overview)
+
 **Using IAP Desktop**
 
 * [Installing IAP Desktop](Installation)
