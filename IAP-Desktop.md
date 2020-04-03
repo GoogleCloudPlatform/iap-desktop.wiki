@@ -1,6 +1,3 @@
-# IAP Desktop
-
-
 IAP Desktop is a Windows application that allows you to manage multiple Remote Desktop connections 
 to Windows VM instances that run on Google Cloud. 
 
