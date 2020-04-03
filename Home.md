@@ -8,8 +8,6 @@ To increase security and flexibility, IAP Desktop uses
 connect to VM instance, combining the convenience of a Remote
 Desktop connection manager with the advantages of Identity-Aware-Proxy.
 
-![Architecture](/GoogleCloudPlatform/iap-windows-rdc-plugin/raw/master/doc/images/Architecture.svg?sanitize=true)
-
 
 ## Security
 
@@ -21,6 +19,8 @@ Using RDP over a Cloud IAP TCP forwarding has several key advantages:
 * You can control who should be allowed to connect to a VM in a fine-grained manner by using 
   [Cloud IAM](https://cloud.google.com/iap/docs/using-tcp-forwarding#configuring_access_and_permissions).
 * You do not need to expose RDP over the public internet. 
+
+![Architecture](/GoogleCloudPlatform/iap-windows-rdc-plugin/raw/master/doc/images/Architecture.svg?sanitize=true)
 
 ## Convenience
 
