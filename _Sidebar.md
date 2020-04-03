@@ -1,7 +1,7 @@
 **Using IAP Desktop**
 
 * [Installing IAP Desktop](Installation)
-* [FAQ](FAQ)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 
 **Other resources**
 
