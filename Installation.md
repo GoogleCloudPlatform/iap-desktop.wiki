@@ -4,20 +4,24 @@
 
 To install IAP Desktop, you'll need:
 
-* Windows 8 or higher 
-* No admin rights 
-
-On Windows Server, you'll need:
-
-* Windows Server 2012 or higher
-* Admin rights (Windows Server diables per-user installations by the default)
-
-To use IAP Desktop, you'll need:
-
+* Windows 8, Windows Server 2012, or higher 
 * Internet access (at least to Google APIs), either directly, via NAT, or proxy
-* A Google Cloud project for which you have the **Project Owner** role or a combination of the following roles:
+* You do not need admin rights unless you are installing on Windows Server (Windows Server disables per-user installations by the default)
+
+To use IAP Desktop, you also need:
+
+* A Google Cloud project. If you are a **Project Owner** of the project, you have all permissions needed to use IAP Desktop. Otherwise, you need a combination of the following roles:
   * **Compute Instance Admin** or **Compute Admin** (to list and access VM instances)
   * **IAP-secured Tunnel User** (to use IAP TCP forwarding)
+* A firewall rule that permits access from Identity-Aware-Proxy to VM instances. You can create such a firewall rule by using the following command:
+
+    ```
+    gcloud compute firewall-rules create allow-rdp-ingress-from-iap \
+        --direction=INGRESS \
+        --action=allow \
+        --rules=tcp:3389 \
+        --source-ranges=35.235.240.0/20
+    ```
 
 ## Installation
 
