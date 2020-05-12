@@ -15,10 +15,9 @@ On Windows Server, you'll need:
 To use IAP Desktop, you'll need:
 
 * Internet access (at least to Google APIs), either directly, via NAT, or proxy
-* A Google Cloud project and the following roles (granted by project or by VM instance):
-  * _Compute Instance Admin_ to list and access VM instances
-  * _IAP-secured Tunnel User_ to use IAP TCP forwarding
-  * _Service Account User_ (optional) to generate Windows credentials
+* A Google Cloud project for which you have the **Project Owner** role or a combination of the following roles:
+  * **Compute Instance Admin** or **Compute Admin** (to list and access VM instances)
+  * **IAP-secured Tunnel User** (to use IAP TCP forwarding)
 
 ## Installation
 
