@@ -1,7 +1,7 @@
 **Error "Timeout waiting for TCP tunnel to be created. Check that the respective VM 
 instance permits RDP ingress traffic from Cloud IAP."**
 
-1. Verify that your VPC [permits ingress traffic from Cloud IAP](Quickstart).
+1. Verify that your VPC [permits ingress traffic from Cloud IAP](Installation).
 2. Check that your firewall rules allow TCP ingress traffic from Cloud IAP to port 3389 of your
    VM instance.
 
