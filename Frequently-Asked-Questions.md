@@ -5,6 +5,19 @@ that Remote Desktop is enabled. All VM instances created using the
 [Google public images](https://cloud.google.com/compute/docs/images) have
 Remote Desktop enabled by default.
 
+### Which roles do I need to use IAP Desktop?
+
+To use IAP Desktop, you need the **Project Owner** role or a combination of the following roles:
+
+* **Compute Instance Admin** or **Compute Admin** to list and access VM instances
+* **IAP-secured Tunnel User** to use IAP TCP forwarding
+
+To generate Windows credentials, you also need:
+
+* **Service Account User**
+
+Roles can be grated on a per-project or per-VM instance level. 
+
 ### Why am I missing some instances in Project Explorer?
 
 Project Explorer only shows instances that are known to run Windows. Filtering
