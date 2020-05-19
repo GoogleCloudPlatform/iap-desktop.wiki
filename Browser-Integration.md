@@ -1,0 +1,99 @@
+You can associate IAP Desktop with `iap-rdp:///` links so that clicking such links in a web browser
+causes IAP Desktop to open.
+
+To enable the feature, do the following:
+
+* Open IAP Desktop.
+* Ensure that **Options** > **Associate with 'iap-rdp:///' links** is checked.
+
+By default, the feature is turned off.
+
+## URL format
+
+IAP Desktop supports the following URL format for `iap-rdp:///` links:
+
+```
+iap-rdp:///project-id/zone-id/instance-name
+```
+
+Where:
+
+* `project-id` is the ID of the project, for example `my-project-123`.
+* `zone-id` is the ID of the zone a VM is running in, for example `us-central1-a`.
+* `instance-name` is the name of the VM instance, for example `my-instance-1`.
+
+**Note:** Instead of a triple-slash, you can also use a single slash: `iap-rdp:/project-id/zone-id/instance-name`.
+
+### Parameters
+
+Optionally, you can add additional parameters to the URL to customize the connection behavior:
+
+```
+iap-rdp:///my-project-123/us-central1-a/my-instance-1?Username=bob&DesktopSize=1
+```
+
+The following parameters are supported:
+
+<table>
+<tr>
+    <th>Parameter</th>
+    <th>Value</th>
+</tr>
+<tr>
+    <td><code>Username</code></td>
+    <td>Windows username (SAM format)</td>
+</tr>
+<tr>
+    <td><code>Domain</code></td>
+    <td>Domain (NetBIOS format)</td>
+</tr>
+<tr>
+    <td><code>ConnectionBar</code></td>
+    <td>Controls whether the connection bar is shown in full-screen mode:
+        <ul>
+            <li><code>0</code> - automatically hide</li>
+            <li><code>1</code> - pinned</li>
+            <li><code>2</code> - off</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><code>DesktopSize</code></td>
+    <td>Controls the remote desktop resolution/size:
+        <ul>
+            <li><code>0</code> - same as client size</li>
+            <li><code>1</code> - same as screen size</li>
+            <li><code>2</code> - automatically adjust</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><code>ColorDepth</code></td>
+    <td>Controls the color depth of the remote desktop:
+        <ul>
+            <li><code>0</code> - high color</li>
+            <li><code>1</code> - true color</li>
+            <li><code>2</code> - deep color</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><code>AudioMode</code></td>
+    <td>Controls how audio is played:
+        <ul>
+            <li><code>0</code> - play locally</li>
+            <li><code>1</code> - play on server</li>
+            <li><code>2</code> - do not play</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><code>RedirectClipboard</code></td>
+    <td>Controls whether clipboard contents can be shared with remote desktop:
+        <ul>
+            <li><code>0</code> - disabled</li>
+            <li><code>1</code> - enabled</li>
+        </ul>
+    </td>
+</tr>
+</table>

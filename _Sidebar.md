@@ -4,6 +4,7 @@
 
 * [Installing IAP Desktop](Installation)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
+* [Browser integration](Browser-Integration)
 
 **Other resources**
 
