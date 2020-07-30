@@ -51,7 +51,7 @@ The following parameters are supported:
     <td><code>ConnectionBar</code></td>
     <td>Controls whether the connection bar is shown in full-screen mode:
         <ul>
-            <li><code>0</code> - automatically hide</li>
+            <li><code>0</code> - automatically hide (default)</li>
             <li><code>1</code> - pinned</li>
             <li><code>2</code> - off</li>
         </ul>
@@ -63,7 +63,7 @@ The following parameters are supported:
         <ul>
             <li><code>0</code> - same as client size</li>
             <li><code>1</code> - same as screen size</li>
-            <li><code>2</code> - automatically adjust</li>
+            <li><code>2</code> - automatically adjust (default)</li>
         </ul>
     </td>
 </tr>
@@ -72,7 +72,7 @@ The following parameters are supported:
     <td>Controls the color depth of the remote desktop:
         <ul>
             <li><code>0</code> - high color</li>
-            <li><code>1</code> - true color</li>
+            <li><code>1</code> - true color (default)</li>
             <li><code>2</code> - deep color</li>
         </ul>
     </td>
@@ -81,7 +81,7 @@ The following parameters are supported:
     <td><code>AudioMode</code></td>
     <td>Controls how audio is played:
         <ul>
-            <li><code>0</code> - play locally</li>
+            <li><code>0</code> - play locally (default)</li>
             <li><code>1</code> - play on server</li>
             <li><code>2</code> - do not play</li>
         </ul>
@@ -92,7 +92,17 @@ The following parameters are supported:
     <td>Controls whether clipboard contents can be shared with remote desktop:
         <ul>
             <li><code>0</code> - disabled</li>
-            <li><code>1</code> - enabled</li>
+            <li><code>1</code> - enabled (default)</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><code>CredentialGenerationBehavior</code></td>
+    <td>Controls whether the user is offered to generate new credentials when connecting:
+        <ul>
+            <li><code>0</code> - always </li>
+            <li><code>1</code> - only if no existing credentials found (default)</li>
+            <li><code>2</code> - never</li>
         </ul>
     </td>
 </tr>
