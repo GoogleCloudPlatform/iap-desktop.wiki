@@ -28,11 +28,7 @@ IAP Desktop also provides a number of additional features
 that make working with Windows VMs on Google Cloud more convinient:
 
 * _Generate Windows logon credentials_ 
-  lets you create a user and [generates a password for a Windows VM instance](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances) 
-  and saves the credentials in RDCMan. If a Windows account does not exist on the instance yet, 
-  the command will create a new local Administrator account, otherwise it will reset the
-  password of the existing account. 
-  This feature requires the _Compute Engine Admin_ role in GCP.
+  lets you create a user and [generates a password for a Windows VM instance](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances). The credentials are encrypted by using the [Windows Data Protection API](https://en.wikipedia.org/wiki/Data_Protection_API) (DPAPI) and stored in the _current user_ part of the Windows registry.
 * _Show serial port output_ tails the [serial port output](https://cloud.google.com/compute/docs/instances/viewing-serial-port-output)
   of an instance. This feature allows you to observe the boot process or analyze startup issues.
 * _Open in Cloud Console_ takes you to the instance details in the Cloud Console.
