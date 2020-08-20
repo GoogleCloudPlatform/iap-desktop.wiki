@@ -34,14 +34,14 @@ To customize the connection settings, you can use the **Connection Settings** to
     ![Connection settings](images/Connection-Settings.png)
 
     **Note**: If you specify a setting
-    that deviates from the default, it is shown in bold type face.
+    that deviates from the default, it is shown in bold typeface.
 
 Instead of customizing settings for each VM instance individually, you can also specify settings that apply to 
 an entire zone or projects:
 
 1.  In the **Project Explorer** tool window, right-click a zone or project and select **Connection Settings**.
 1.  In the **Connection Settings** window, customize settings as needed. The settings apply to all VM instances
-    in the respective zone or project, unless explicitly overriden.
+    in the respective zone or project, unless explicitly overridden.
 
 
 ## What's next
