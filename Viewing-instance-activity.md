@@ -45,7 +45,7 @@ serial ports:
 * **Serial port 1** (COM1) contains boot output as well as diagnostic information emitted by
   [agents](https://cloud.google.com/compute/docs/images/guest-environment)
 * **Serial port 3** (COM3) is commonly used by Windows Setup when [performing in-place upgrades of Windows Server](https://cloud.google.com/compute/docs/tutorials/performing-in-place-upgrade-windows-server)
-* **Serial port 4** (COM4) is used by agents to communicate with tools, for example when [createing a Windows user account](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances)
+* **Serial port 4** (COM4) is used by agents to communicate with tools, for example when [creating a Windows user account](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances)
 
 To view **Serial port 1** (COM1) if an instance, do the following:
 
