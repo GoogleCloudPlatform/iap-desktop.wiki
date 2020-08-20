@@ -1,19 +1,22 @@
-# Installation
-
 ## Prerequisites
 
 To install IAP Desktop, you'll need:
 
-* Windows 8, Windows Server 2012, or higher 
+* Desktop: Windows 8 or higher 
+* Server: Windows Server 2012 or higher
 * Internet access (at least to Google APIs), either directly, via NAT, or proxy
-* You do not need admin rights unless you are installing on Windows Server (Windows Server disables per-user installations by the default)
+
+You do not need admin rights unless you are installing on Windows Server. 
 
 To use IAP Desktop, you also need:
 
-* A Google Cloud project. If you are a **Project Owner** of the project, you have all permissions needed to use IAP Desktop. Otherwise, you need a combination of the following roles:
-  * **Compute Instance Admin** or **Compute Admin** (to list and access VM instances)
-  * **IAP-secured Tunnel User** (to use IAP TCP forwarding)
-* A firewall rule that permits access from Identity-Aware-Proxy to VM instances. You can create such a firewall rule by using the following command:
+* A [Google Cloud project](https://cloud.google.com/resource-manager/docs/creating-managing-projects). 
+  If you are a **Project Owner** of the project, you have all permissions needed to use IAP Desktop. Otherwise, you need a combination of the following roles:
+  * [Compute Instance Admin](https://cloud.google.com/compute/docs/access/iam#compute.instanceAdmin.v1) or 
+    [Compute Admin](https://cloud.google.com/compute/docs/access/iam#compute.admin) (to list and access VM instances)
+  * [IAP-secured Tunnel User](https://cloud.google.com/iap/docs/managing-access#roles) (to use IAP TCP forwarding)
+* A [firewall rule](https://cloud.google.com/vpc/docs/firewalls) that permits access from Identity-Aware-Proxy to VM instances. 
+  You can create such a firewall rule by using the following command:
 
     ```
     gcloud compute firewall-rules create allow-rdp-ingress-from-iap \
@@ -23,9 +26,12 @@ To use IAP Desktop, you also need:
         --source-ranges=35.235.240.0/20
     ```
 
-## Installation
+    For further details setting up permissions and firewall rules, see 
+    [Preparing your project for IAP TCP forwarding](https://cloud.google.com/iap/docs/using-tcp-forwarding#preparing_your_project_for_tcp_forwarding).
 
-To install IAP Desktop, follow these steps:
+## Installing IAP Desktop
+
+To install IAP Desktop on your computer, follow these steps:
 
 1. Double-click the downloaded installer package
 1. Follow the instructions of the installer. Once you reach the 
@@ -33,11 +39,15 @@ To install IAP Desktop, follow these steps:
 
    ![MSI](images/02-installer.png)
 
-1. Because this is the first time you use IAP Desktop, you are prompted to sign in.
+## Connecting to your Google Cloud project
+
+You now set up IAP Desktop for first use:
+
+1. On the Sign-in dialog, click **Sign in with Google**:
 
    ![Sign in](images/03-signin.png)
 
-1. Click **Sign in with Google** and follow the instructions in the browser. 
+1. Follow the instructions in the browser to authorize IAP Desktop to access your Google Cloud project. 
 1. In the **Add project** dialog, type the name or ID of a Google Cloud project that contains
    Windows VM instances, then click **OK**.
 
@@ -51,4 +61,8 @@ To install IAP Desktop, follow these steps:
 
 This completes the installation of IAP Desktop. 
 
-<!-- Next, learn how to [configure Identity-Aware-Proxy access to your project](IAP-Setup).-->
+## What's next
+
+* Learn how to [connect to VM instances](Connecting-to-instances)
+* Read more about [manage projects](Managing-projects)
+* Review how IAP Desktop [protects your privacy and stores your credentials](Privacy)

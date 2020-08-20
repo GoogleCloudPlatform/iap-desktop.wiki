@@ -1,0 +1,51 @@
+
+
+## Connecting to the Remote Desktop
+
+To connect to the Remote Desktop of a VM instance, do the following:
+
+1. In the **Project Explorer** tool window, right-click a VM instance and select **Connect**:
+
+   ![Context menu](images/Connecting.png)
+
+1. If this is the first time you connect to the VM instance, you'll see a prompt:
+   
+   ![Credential prompt](images/Credential-Prompt.png)
+
+   * Select **Generate new credentials** to [create a Windows user account](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances)
+     on the selected VM instance and to connect using this account.  Creating a Windows user account requires [special permissions](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances#permissions-required-for-this-task).
+    If you do not have these permissions, this option is not shown.
+
+   * Select **Configure credentials** to jump to the **Connection Settings** tool window where you can
+     specify and save Windows credentials. IAP Desktop will use these saved credentials in subsequent
+     connection attempts.
+
+   * Select **Connect without configuring credentials** if you do not want to save any credentials. You will still
+     see a credential prompt, but the username and password will not be saved for future use.
+
+
+## Customize connection settings
+
+To customize the connection settings, you can use the **Connection Settings** tool window:
+
+1.  In the **Project Explorer** tool window, right-click a VM instance and select **Connection Settings**.
+1.  In the **Connection Settings** window, customize settings as needed. 
+
+    ![Connection settings](images/Connection-Settings.png)
+
+    **Note**: If you specify a setting
+    that deviates from the default, it is shown in bold type face.
+
+Instead of customizing settings for each VM instance individually, you can also specify settings that apply to 
+an entire zone or projects:
+
+1.  In the **Project Explorer** tool window, right-click a zone or project and select **Connection Settings**.
+1.  In the **Connection Settings** window, customize settings as needed. The settings apply to all VM instances
+    in the respective zone or project, unless explicitly overriden.
+
+
+## What's next
+
+* Learn how to [troubleshoot common connection issues](Troubleshooting)
+* Read more about [manage projects](Managing-projects)
+* See how you can [integrate IAP Desktop with your web browser](Browser-Integration)

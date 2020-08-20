@@ -1,9 +1,7 @@
 ![IAP Desktop](images/Artwork.png)
 
 IAP Desktop is a Windows application that allows you to manage multiple Remote Desktop connections 
-to Windows VM instances that run on Google Cloud. 
-
-To increase security and flexibility, IAP Desktop uses 
+to Windows VM instances that run on Google Cloud. IAP Desktop uses 
 [Identity-Aware-Proxy TCP tunneling](https://cloud.google.com/iap/docs/tcp-forwarding-overview) to 
 connect to VM instance, combining the convenience of a Remote
 Desktop connection manager with the advantages of Identity-Aware-Proxy.
@@ -34,3 +32,14 @@ that make working with Windows VMs on Google Cloud more convinient:
 * _Open in Cloud Console_ takes you to the instance details in the Cloud Console.
 * _Show Stackdriver logs_ takes you to the logs of the VM instance.
 Learn more about [installing](Installation) and [using IAP Desktop](Quickstart).
+
+
+## How-to guides
+
+* [Setting up IAP-Desktop](Installation)
+* [Connecting to VM instances](Connecting-to-instances)
+* [Connecting to VM instances from within a web browser](Browser-Integration)
+* [Viewing instance details](Viewing-instance-details)
+* [Viewing instance activity](Viewing-instance-activity)
+* [Analyzing VM instance usage](Analyzing-usage)
+* [Troubleshooting](Troubleshooting)

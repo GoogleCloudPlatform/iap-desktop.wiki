@@ -1,12 +1,16 @@
 [Overview](Home)
 
-**Using IAP Desktop**
+**How-to guides**
 
-* [Installing IAP Desktop](Installation)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Browser integration](Browser-Integration)
-
-**Other resources**
-
+* [Setting up IAP-Desktop](Installation)
+* [Connecting to VM instances](Connecting-to-instances)
+* [Connecting to VM instances from within a web browser](Browser-Integration)
+* [Viewing instance details](Viewing-instance-details)
+* [Viewing instance activity](Viewing-instance-activity)
+* [Analyzing VM instance usage](Analyzing-usage)
 * [Troubleshooting](Troubleshooting)
+
+**Reference**
+
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy](Privacy)

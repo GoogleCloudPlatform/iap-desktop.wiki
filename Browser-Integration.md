@@ -1,5 +1,6 @@
-You can associate IAP Desktop with `iap-rdp:///` links so that clicking such links in a web browser
-causes IAP Desktop to open.
+You can launch IAP Desktop from within a web browser by using `iap-rdp:///` links. 
+
+## Prerequisites
 
 To enable the feature, do the following:
 
@@ -103,8 +104,15 @@ The following parameters are supported:
             <li><code>0</code> - allow generating new credentials</li>
             <li><code>1</code> - allow generating new credentials if no existing credentials found (default)</li>
             <li><code>2</code> - do not allow generating new credentials</li>
-            <li><code>3</code> - force user to generate new credentials</li>
+            <!--<li><code>3</code> - force user to generate new credentials</li>-->
         </ul>
     </td>
 </tr>
 </table>
+
+
+
+## What's next
+
+* Read more about [connecting to VM instances](Connecting-to-instances)
+* See how you can use IAP Desktop to [view instance details](Viewing-instance-details)
