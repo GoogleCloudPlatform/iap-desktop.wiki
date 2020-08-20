@@ -100,9 +100,10 @@ The following parameters are supported:
     <td><code>CredentialGenerationBehavior</code></td>
     <td>Controls whether the user is offered to generate new credentials when connecting:
         <ul>
-            <li><code>0</code> - always </li>
-            <li><code>1</code> - only if no existing credentials found (default)</li>
-            <li><code>2</code> - never</li>
+            <li><code>0</code> - allow generating new credentials</li>
+            <li><code>1</code> - allow generating new credentials if no existing credentials found (default)</li>
+            <li><code>2</code> - do not allow generating new credentials</li>
+            <li><code>3</code> - force user to generate new credentials</li>
         </ul>
     </td>
 </tr>
