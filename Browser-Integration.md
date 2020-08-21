@@ -104,7 +104,7 @@ The following parameters are supported:
             <li><code>0</code> - allow generating new credentials</li>
             <li><code>1</code> - allow generating new credentials if no existing credentials found (default)</li>
             <li><code>2</code> - do not allow generating new credentials</li>
-            <!--<li><code>3</code> - force user to generate new credentials</li>-->
+            <li><code>3</code> - force user to generate new credentials</li>
         </ul>
     </td>
 </tr>
