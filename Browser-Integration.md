@@ -108,6 +108,11 @@ The following parameters are supported:
         </ul>
     </td>
 </tr>
+<tr>
+    <td><code>RdpPort</code></td>
+    <td>RDP port the server is listening on. Use this parameter if you've configured Windows <a href='https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/change-listening-port'>to use a listening port other than 3389</a>.
+    </td>
+</tr>
 </table>
 
 
