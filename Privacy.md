@@ -33,7 +33,10 @@ is encrypted by using the [Windows Data Protection API](https://en.wikipedia.org
 You can revoke your authorization at any time by selecting **File > Sign out**
 in the menu.
 
-IAP Desktop also allows you to save the username and password used to connect
-to the Remote Desktop of a VM instance. These credentials are also stored 
-in the _current user_ part of the Windows registry. Like the OAuth refresh token,
+IAP Desktop allows you to save additional credentials:
+
+* Credentials used for connecting to the Remote Desktop of VM instances
+* HTTPS proxy credentials
+
+These credentials are also stored in the _current user_ part of the Windows registry. Like the OAuth refresh token,
 all passwords are encrypted by using the DPAPI before storage.
