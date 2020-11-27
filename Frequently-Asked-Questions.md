@@ -40,3 +40,10 @@ per-user installations of MSI packages.
 
 To install IAP Desktop on Windows Server, open an elevated command
 prompt, enter the path to the MSI file, and hit Enter.
+
+### How can I reset the layout of my tool windows
+
+To reset the location of tool windows, do the following:
+
+* Close IAP Desktop
+* Open a command prompt and run `reg delete HKCU\Software\Google\IapDesktop\1.0\ToolWindows`
