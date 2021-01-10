@@ -12,5 +12,6 @@
 
 **Reference**
 
+* [Command line options](Command-Line-Options)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy](Privacy)
