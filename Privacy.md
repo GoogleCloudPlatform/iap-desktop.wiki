@@ -30,7 +30,7 @@ automatically the next time you use it. This refresh token
 is encrypted by using the [Windows Data Protection API](https://en.wikipedia.org/wiki/Data_Protection_API)
 (DPAPI) and stored in the _current user_ part of the Windows registry. 
 
-You can revoke your authorization at any time by selecting **File > Sign out**
+You can revoke your authorization at any time by selecting **File > Sign out and exit**
 in the menu.
 
 IAP Desktop allows you to save additional credentials:
