@@ -13,5 +13,6 @@
 **Reference**
 
 * [Command line options](Command-Line-Options)
+* [Required IAM roles](Roles)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy](Privacy)

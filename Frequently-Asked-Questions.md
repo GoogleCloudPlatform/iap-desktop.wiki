@@ -9,30 +9,25 @@ Remote Desktop enabled by default.
 
 ### Which IAM roles do I need to use IAP Desktop?
 
-To use IAP Desktop, you need the **Project Owner** role or a combination of the following roles:
+The IAM roles required to use IAP Desktop depend on the feature set that you use.
+See [Roles](Roles) for details on which roles are required by individual features.
 
-* **Compute Instance Admin** or **Compute Admin** to list and access VM instances
-* **IAP-secured Tunnel User** to use IAP TCP forwarding
+### Do I need local admin rights to install IAP Desktop on my machine?
 
-To generate Windows credentials, you also need:
-
-* **Service Account User**
-
-Roles can be grated on a per-project or per-VM instance level. 
-
-### Why do I need admin rights to install IAP Desktop on Windows Server?
+No, IAP Destop can be installed without admin rights unless you are installing
+on a Windows Server system. 
 
 On Windows Server, the default group policy is configured to disallow
-per-user installations of MSI packages.
-
-To install IAP Desktop on Windows Server, open an elevated command
+per-user installations of MSI packages. To install IAP Desktop on 
+Windows Server, open an elevated command
 prompt, enter the path to the MSI file, and hit Enter.
+
 
 ## Usage
 
 ### Why am I missing some instances in Project Explorer?
 
-Project Explorer only shows instances that are known to run Windows. Filtering
+By default, Project Explorer only shows Windows instances. Filtering
 is performed based on _license_ and _guest OS features_ metadata of the VM
 instance's disks.
 
