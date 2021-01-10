@@ -47,5 +47,4 @@ an entire zone or projects:
 ## What's next
 
 * Learn how to [troubleshoot common connection issues](Troubleshooting)
-* Read more about [manage projects](Managing-projects)
 * See how you can [integrate IAP Desktop with your web browser](Browser-Integration)
