@@ -12,8 +12,7 @@ To use IAP Desktop, you also need:
 
 * A [Google Cloud project](https://cloud.google.com/resource-manager/docs/creating-managing-projects). 
   If you are a **Project Owner** of the project, you have all permissions needed to use IAP Desktop. Otherwise, you need a combination of the following roles:
-  * [Compute Instance Admin](https://cloud.google.com/compute/docs/access/iam#compute.instanceAdmin.v1) or 
-    [Compute Admin](https://cloud.google.com/compute/docs/access/iam#compute.admin) (to list and access VM instances)
+  * [Compute Viewer](https://cloud.google.com/compute/docs/access/iam) (to list and access VM instances)
   * [IAP-secured Tunnel User](https://cloud.google.com/iap/docs/managing-access#roles) (to use IAP TCP forwarding)
 * A [firewall rule](https://cloud.google.com/vpc/docs/firewalls) that permits access from Identity-Aware-Proxy to VM instances. 
   You can create such a firewall rule by using the following command:
