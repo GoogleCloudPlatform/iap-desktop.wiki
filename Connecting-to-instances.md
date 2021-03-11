@@ -1,8 +1,4 @@
-
-
-## Connecting to the Remote Desktop
-
-To connect to the Remote Desktop of a VM instance, do the following:
+To connect to a Windows VM by using Remote Desktop (RDP), do the following:
 
 1. In the **Project Explorer** tool window, right-click a VM instance and select **Connect**:
 
@@ -23,6 +19,10 @@ To connect to the Remote Desktop of a VM instance, do the following:
    * Select **Connect without configuring credentials** if you do not want to save any credentials. You will still
      see a credential prompt, but the username and password will not be saved for future use.
 
+ 1. IAP Desktop now automatically creates an [IAP TCP forwarding tunnel](https://cloud.google.com/iap/docs/using-tcp-forwarding) and
+    connects you to the Remote Desktop of the Windows VM:
+
+    ![RDP Session](images/RDP-Session.png)
 
 ## Customize connection settings
 
@@ -46,5 +46,6 @@ an entire zone or projects:
 
 ## What's next
 
+* See how you can [connect to Linux VMs by using SSH](Connecting-to-linux-instances)
 * Learn how to [troubleshoot common connection issues](Troubleshooting)
 * See how you can [integrate IAP Desktop with your web browser](Browser-Integration)

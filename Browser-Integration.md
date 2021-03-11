@@ -115,9 +115,12 @@ The following parameters are supported:
 </tr>
 </table>
 
+## Limitations
 
+Connecting to VM instances from within a web browser is currently not supported for SSH.
 
 ## What's next
 
-* Read more about [connecting to VM instances](Connecting-to-instances)
-* See how you can use IAP Desktop to [view instance details](Viewing-instance-details)
+* Read more about [connecting to Windows VM](Connecting-to-instances)
+* See how you can [connect to Linux VMs by using SSH](Connecting-to-linux-instances)
+* Use IAP Desktop to [view instance details](Viewing-instance-details)

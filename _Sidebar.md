@@ -3,8 +3,9 @@
 **How-to guides**
 
 * [Setting up IAP-Desktop](Installation)
-* [Connecting to VM instances](Connecting-to-instances)
-* [Connecting to VM instances from within a web browser](Browser-Integration)
+* [Connecting to Windows VMs](Connecting-to-instances)
+* [Connecting to Linux VMs](Connecting-to-linux-instances)
+* [Connecting to VMs from within a web browser](Browser-Integration)
 * [Viewing instance details](Viewing-instance-details)
 * [Viewing instance activity](Viewing-instance-activity)
 * [Analyzing VM instance usage](Analyzing-usage)

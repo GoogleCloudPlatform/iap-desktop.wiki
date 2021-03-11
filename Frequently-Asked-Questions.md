@@ -7,6 +7,10 @@ that Remote Desktop is enabled. All VM instances created using the
 [Google public images](https://cloud.google.com/compute/docs/images) have
 Remote Desktop enabled by default.
 
+### Do I need to install the Cloud SDK to use IAP Desktop?
+
+No, IAP Desktop does not depend on the Cloud SDK or `gcloud`.
+
 ### Which IAM roles do I need to use IAP Desktop?
 
 The IAM roles required to use IAP Desktop depend on the feature set that you use.
@@ -25,11 +29,6 @@ prompt, enter the path to the MSI file, and hit Enter.
 
 ## Usage
 
-### Why am I missing some instances in Project Explorer?
-
-By default, Project Explorer only shows Windows instances. Filtering
-is performed based on _license_ and _guest OS features_ metadata of the VM
-instance's disks.
 
 ### How can I reset the layout of my tool windows?
 
@@ -61,3 +60,13 @@ Yes.
 ### Can I use IAP Desktop with Remote Desktop Gateway?
 
 Currently not, but this feature might be added soon.
+
+
+## SSH
+
+### Can I use my existing private key?
+
+No, IAP Desktop [maintains its own RSA key pair](Privacy#ssh-keys). 
+
+Google Cloud lets you use multiple SSH private keys, so you can continue to
+use your existing private key for other SSH clients.
