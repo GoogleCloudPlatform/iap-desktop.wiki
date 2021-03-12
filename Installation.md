@@ -20,7 +20,7 @@ To use IAP Desktop, you'll also need:
     gcloud compute firewall-rules create allow-rdp-ingress-from-iap \
         --direction=INGRESS \
         --action=allow \
-        --rules=tcp:3389 \
+        --rules=tcp:3389,tcp:22 \
         --source-ranges=35.235.240.0/20
     ```
 
