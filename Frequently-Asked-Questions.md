@@ -11,11 +11,6 @@ Remote Desktop enabled by default.
 
 No, IAP Desktop does not depend on the Cloud SDK or `gcloud`.
 
-### Which IAM roles do I need to use IAP Desktop?
-
-The IAM roles required to use IAP Desktop depend on the feature set that you use.
-See [Roles](Roles) for details on which roles are required by individual features.
-
 ### Do I need local admin rights to install IAP Desktop on my machine?
 
 No, IAP Destop can be installed without admin rights unless you are installing
@@ -29,6 +24,10 @@ prompt, enter the path to the MSI file, and hit Enter.
 
 ## Usage
 
+### Which IAM roles do I need to use IAP Desktop?
+
+The IAM roles required to use IAP Desktop depend on the feature set that you use.
+See [Roles](Roles) for details on which roles are required by individual features.
 
 ### How can I reset the layout of my tool windows?
 
@@ -45,7 +44,12 @@ to use IAP Desktop to access machines that are deployed elsewhere.
 
 
 
-## Remote Desktop Services
+## Remote Desktop
+
+### Does IAP Desktop work for non-Administrator users?
+
+To connect to a Windows VM by using Remote Desktop, you must have the [Allow log on through Remote Desktop Services](https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/allow-log-on-through-remote-desktop-services) privilege on the VM. By default, only members of the local **Administrator** group have this privilege, but you can grant the privilege to other users by adding them to the **Remote Desktop 
+Users** group.
 
 ### Do I need RDS CALs to use IAP Desktop?
 
