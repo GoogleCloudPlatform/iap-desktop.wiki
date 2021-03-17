@@ -19,7 +19,7 @@ Using RDP over a Cloud IAP TCP forwarding has several key advantages:
   [Cloud IAM](https://cloud.google.com/iap/docs/using-tcp-forwarding#configuring_access_and_permissions).
 * You do not need to expose SSH or RDP over the public internet. 
 
-![Architecture](/GoogleCloudPlatform/iap-windows-rdc-plugin/raw/master/doc/images/Architecture.svg?sanitize=true)
+![Architecture](https://cloud.google.com/iap/images/iap-tcp-forwarding-diagram.png)
 
 ## Convenience
 
