@@ -1,22 +1,32 @@
-**Error "Timeout waiting for TCP tunnel to be created. Check that the respective VM 
-instance permits RDP ingress traffic from Cloud IAP."**
+## Remote Desktop
 
-1. Verify that your VPC [permits ingress traffic from Cloud IAP](Installation).
-2. Check that your firewall rules allow TCP ingress traffic from Cloud IAP to port 3389 of your
-   VM instance.
+### Redundant "Your credentials did not work" dialogs
 
+<table><tr><td>
 
-**Desktop firewall warnings**
+**Symptom**: You've configured valid credentials, but each time you try to connect to a VM, the _Your credentials did not work_ dialog appears. After re-entering the same credentials again, the connection succeeds.
+
+This behavior can be caused by the [Always prompt for password upon connection](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_PASSWORD) group policy. This policy is configured by default on [CIS hardened images](https://www.cisecurity.org/cis-hardened-images/google/).
+
+IAP Desktop cannot distinguish between genuine authentication failures and prompts triggered by this policy.
+</td></tr></table>
+
+### Desktop firewall warnings
+
+<table><tr><td>
+
+**Symptom**: Your local Desktop firewall shows a warning every time you connect to a VM instance by using IAP Desktop.
 
 For each VM instance you connect to via Cloud IAP, IAP Desktop opens a TCP
 socket that listens on `127.0.0.1` (using a dynamic port number). This port
 is necessary to relay the RDP traffic from the Remote Desktop component 
-to Cloud IAP.
+to Cloud IAP. You can therefore ignore these warnings.
+</td></tr></table>
 
-**Other errors**
+### Other errors
 
-If you are seeting other error messages, try manually establishing
-a Cloud IAP TCP forwarding tunnel:
+<table><tr><td>
+If you are seeting other error messages, try manually establishing a Cloud IAP TCP forwarding tunnel:
 
 1. If you have not installed the Cloud SDK yet, 
    [download and install it first](https://cloud.google.com/sdk/docs/downloads-interactive).
@@ -30,3 +40,4 @@ a Cloud IAP TCP forwarding tunnel:
 
 If establishing the tunnel does not work, check if a local firewall is blocking `gcloud`
 from binding to a local port or blocking communication with Cloud IAP.
+</td></tr></table>
