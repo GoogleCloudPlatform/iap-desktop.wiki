@@ -52,7 +52,7 @@ all passwords are encrypted by using the DPAPI before storage.
 
 IAP Desktop uses a 3072 bit RSA key pair to establish SSH connections to Linux instances. The
 key is stored in the user's Windows profile by the 
-[Microsoft Software Key Storage Provider](https://docs.microsoft.com/en-us/windows/win32/seccertenroll/cng-key-storage-providers#microsoft-software-key-storage-provider).
+[Microsoft Software Key Storage Provider](https://docs.microsoft.com/en-us/windows/win32/seccertenroll/cng-key-storage-providers#microsoft-software-key-storage-provider). You can list keys by running `certutil -csp "Microsoft Software Key Storage Provider" -key -user | findstr IAPDESKTOP_`.
 
 ### Proxy credentials
 
