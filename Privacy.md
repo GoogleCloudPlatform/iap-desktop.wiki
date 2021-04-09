@@ -50,7 +50,7 @@ all passwords are encrypted by using the DPAPI before storage.
 
 ### SSH keys
 
-IAP Desktop uses an RSA key pair to establish SSH connections to Linux instances. The
+IAP Desktop uses a 3072 bit RSA key pair to establish SSH connections to Linux instances. The
 key is stored in the user's Windows profile by the 
 [Microsoft Software Key Storage Provider](https://docs.microsoft.com/en-us/windows/win32/seccertenroll/cng-key-storage-providers#microsoft-software-key-storage-provider).
 
