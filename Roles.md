@@ -1,13 +1,64 @@
-The IAM roles required to use IAP Desktop depend on the feature set that you use:
+The IAM roles required to use IAP Desktop depend on the feature set that you use.
 
-| Feature                                                                       | Required IAM role(s) | Resource | 
-| ----------------------------------------------------------------------------- | -------------------- | -------- |
-| [Connect to VM instances from within a web browser](Browser-Integration)      | [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles)  | VM instance or project |
-| Add a project to the Project Explorer, listing VM instances                   | [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) | Project |
-| [Connect to VM instances](Connecting-to-instances) in Project Explorer        | [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles)  | VM instance or project |
-| Generate Windows logon credentials                                            | [Compute Instance Admin](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) and [Service Account User](https://cloud.google.com/iam/docs/understanding-roles#service-accounts-roles) if the VM has an associated service account |VM instance/service account or project |
-| View logs                                                                     | [Logs Viewer](https://cloud.google.com/iam/docs/understanding-roles#logging-roles) | Project |
-| View serial port output or [instance details](Viewing-instance-details)       | [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) | VM instance or project |
-| [Analyzing VM instance and sole tenant node usage](Analyzing-usag)    | [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles), [Logs Viewer](https://cloud.google.com/iam/docs/understanding-roles#logging-roles), and optionally [Storage Object Viewer](https://cloud.google.com/iam/docs/understanding-roles#cloud-storage-roles) (to access audit logs exported to Cloud Storage) | Project |
+_Note: You can use custom roles instead of predefined IAM roles._
 
-You can use custom roles instead of predefined IAM roles.
+## Add project to Project Explorer 
+
+Required roles (on project):
+
+* [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles)
+
+## Connecting to Linux VM instances that use OS Login 
+
+Required roles (on project or instance):
+
+* [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles)
+* [Compute OS (Admin) Login role](https://cloud.google.com/compute/docs/access/iam#compute.osAdminLogin)
+* [Service Account User](https://cloud.google.com/iam/docs/understanding-roles#service-accounts-roles) (only if the VM has an attached service account)
+
+## Connecting to Linux VM instances that don't use OS Login 
+
+Required roles (on project or instance):
+
+* [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles)
+* [Compute Instance Admin](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) 
+* [Service Account User](https://cloud.google.com/iam/docs/understanding-roles#service-accounts-roles) (only if the VM has an attached service account)
+
+## Connecting to Windows VM instances
+
+Required roles (on project or instance):
+
+* [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles) 
+
+## Connecting to Windows VMs from within a web browser
+
+Required roles (on project or instance):
+
+* [IAP-secured Tunnel User](https://cloud.google.com/iam/docs/understanding-roles#cloud-iap-roles)
+
+## Generate Windows logon credentials   
+
+Required roles (on project or instance):
+
+* [Compute Instance Admin](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) 
+* [Service Account User](https://cloud.google.com/iam/docs/understanding-roles#service-accounts-roles) (only if the VM has an attached service account)
+
+## View logs 
+
+Required roles (on project):
+
+* [Logs Viewer](https://cloud.google.com/iam/docs/understanding-roles#logging-roles)
+
+## View serial port output or instance details
+
+Required roles (on project or instance):
+
+* [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles) 
+
+## Analyzing VM instance and sole tenant node usage
+
+Required roles (on project):
+
+* [Compute Viewer](https://cloud.google.com/iam/docs/understanding-roles#compute-engine-roles)
+* [Logs Viewer](https://cloud.google.com/iam/docs/understanding-roles#logging-roles)
+* [Storage Object Viewer](https://cloud.google.com/iam/docs/understanding-roles#cloud-storage-roles) (optional, to access audit logs exported to Cloud Storage)
