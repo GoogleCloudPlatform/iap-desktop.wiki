@@ -9,6 +9,7 @@
 * [Viewing instance details](Viewing-instance-details)
 * [Viewing instance activity](Viewing-instance-activity)
 * [Analyzing VM instance usage](Analyzing-usage)
+* [Using a proxy server](Proxy-Configuration)
 * [Troubleshooting](Troubleshooting)
 
 **Reference**
