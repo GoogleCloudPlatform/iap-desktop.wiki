@@ -9,12 +9,12 @@
 * [Viewing instance details](Viewing-instance-details)
 * [Viewing instance activity](Viewing-instance-activity)
 * [Analyzing VM instance usage](Analyzing-usage)
-* [Using a proxy server](Proxy-Configuration)
 * [Troubleshooting](Troubleshooting)
 
 **Reference**
 
 * [Command line options](Command-Line-Options)
 * [Required IAM roles](Roles)
+* [Proxy configuration](Proxy-Configuration)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy](Privacy)
