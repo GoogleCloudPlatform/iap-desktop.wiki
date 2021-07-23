@@ -4,7 +4,7 @@ You can centrally manage IAP Desktop by using Active Directory
 ## Distributing IAP Desktop to workstations
 
 You can use a group policy object (GPO) to automatically install IAP Desktop for
-your users.
+your users:
 
 1.  Download the IAP Desktop MSI package and copy it to a file share that is readable by domain users.
 1.  In the **Group Policy Management Console**, create or select a GPO.
@@ -25,9 +25,6 @@ your users.
     1.  Set **Ignore language when deploying this package** to **Enabled**, then click **OK**.
     1.  Click **OK** to close the properties dialog.
 1.  Close the Group Policy Management Editor window.
-
-**Note**: If you distribute IAP Desktop by using group policy, it's best to disable automatic updates. See
-next section for details.
 
 
 ## Restricting copy/paste and other Remote Desktop features
