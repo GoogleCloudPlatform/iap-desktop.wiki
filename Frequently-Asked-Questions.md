@@ -16,11 +16,9 @@ No, IAP Desktop does not depend on the Cloud SDK or `gcloud`.
 No, IAP Destop can be installed without admin rights unless you are installing
 on a Windows Server system. 
 
-On Windows Server, the default group policy is configured to disallow
-per-user installations of MSI packages. To install IAP Desktop on 
-Windows Server, open an elevated command
-prompt, enter the path to the MSI file, and hit Enter.
-
+Windows Server doesn't allow per-user installations by default. See 
+[Troubleshooting](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Troubleshooting).
+for details on how to install IAP Desktop on Windows Server.
 
 ## Usage
 
