@@ -1,6 +1,43 @@
 ## Remote Desktop
 
-### Redundant "Your credentials did not work" dialogs
+### "You need administrative privileges to install IAP Desktop on Windows Server"
+
+<table><tr><td>
+On Windows Server, the <a href='https://docs.microsoft.com/en-us/windows/win32/msi/disableuserinstalls'>DisableUserInstalls</a> policy disables per-user installations by default. To install IAP Desktop on Windows Server, use one of the following options:<br><br>
+
+**Install as elevated user:**
+
+You can sidestep the DisableUserInstalls policy by launching the installer as an elevated user:
+
+1. Start an elevated command prompt
+1. Launch the installer: `msiexec /i "IapDesktop.msi"`
+
+
+**Change the DisableUserInstalls policy**:
+
+You can permanently change the DisableUserInstalls policy by editing the local group policy on the server:
+
+1.  In the Group Policy Editor navigate to **Computer Configuration > Administrative Templates > Windows Components > Windows Installer**
+2.  In the right pane, double-click **Prohibit User Installs**
+3.  Click **Disabled** (to enable installations) or **Enabled** (to disable installations)
+4.  Click **OK** and close the Group Policy Editor
+5.  Retry the installation.
+
+**Performing an administrative installation**:
+
+If you don't have administrative privileges, you can perform an _administrative install_, which extracts the files of the MSI package to a local folder:
+
+1.  Open a command prompt.
+2.  Run the installer `msiexec /A "%USERPROFILE%\Downloads\IapDesktop.msi" TARGETDIR="%APPDATA%" /QB!`
+    
+   +   `/A` instructs msiexec to perform an administrative install
+   +   `TARGETDIR` specifies the directory to extract files to
+   +   `/QB!` runs the installation silently
+        
+The administrative install won't create an entry in the Start menu. To launch IAP Desktop, run `%APPDATA%\Google\IAP Desktop\IapDesktop.exe`.
+</td></tr></table>
+
+### "Your credentials did not work" dialogs are shown, despite saved credentials
 
 <table><tr><td>
 
