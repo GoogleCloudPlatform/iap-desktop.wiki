@@ -18,4 +18,4 @@
 * [Required IAM roles](Roles)
 * [Proxy configuration](Proxy-Configuration)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Privacy](Privacy)
+* [Privacy & Security](Privacy)
