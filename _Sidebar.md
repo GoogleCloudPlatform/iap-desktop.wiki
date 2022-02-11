@@ -14,6 +14,7 @@
 
 **Reference**
 
+* [Keyboard shortcuts](Keyboard-shortcuts)
 * [Command line options](Command-Line-Options)
 * [Required IAM roles](Roles)
 * [Proxy configuration](Proxy-Configuration)
