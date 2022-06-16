@@ -24,7 +24,7 @@ To use IAP Desktop, you'll also need:
         --source-ranges=35.235.240.0/20
     ```
 
-    For further details setting up permissions and firewall rules, see 
+    For further details on setting up permissions and firewall rules, see 
     [Preparing your project for IAP TCP forwarding](https://cloud.google.com/iap/docs/using-tcp-forwarding#preparing_your_project_for_tcp_forwarding).
 
 ## Installing IAP Desktop
