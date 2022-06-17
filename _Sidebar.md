@@ -6,6 +6,7 @@
 * [Connecting to Windows VMs](Connecting-to-instances)
 * [Connecting to Linux VMs](Connecting-to-linux-instances)
 * [Connecting to VMs from within a web browser](Browser-Integration)
+* [Managing profiles](Managing-profiles)
 * [Viewing instance details](Viewing-instance-details)
 * [Viewing instance activity](Viewing-instance-activity)
 * [Analyzing VM instance usage](Analyzing-usage)
