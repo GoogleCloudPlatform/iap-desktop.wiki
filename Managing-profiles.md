@@ -14,7 +14,7 @@ To add a profile, do the following:
     ![Add profile](images/add-profile-2.png)
 
     A new instance of IAP Desktop opens, prompting you to sign in. The
-    instance uses the newly created profile and any settings you make
+    instance uses the newly created profile and any changes you make
     in this profile don't affect your other profiles.
     
 ## Switching between profiles
@@ -23,6 +23,8 @@ To switch between profiles, click on your username in the status bar and
 select the profile you want to switch to.
 
 ![Switching profiles](images/switch-profiles.png)
+
+You can use multiple profiles in parallel.
 
 ## Deleting a profile
 
