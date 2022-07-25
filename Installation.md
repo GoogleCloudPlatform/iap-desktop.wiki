@@ -1,13 +1,12 @@
 ## Prerequisites
 
-To install IAP Desktop, you'll need:
+To install IAP Desktop, you need:
 
 * Windows 8, Windows Server 2012 or higher
-* Internet access (at least to Google APIs), either directly, via NAT, or via a HTTP proxy
+* Internet access (at least to Google APIs), either directly, via NAT, or via an HTTP proxy
+* You do not need admin rights unless you are installing on Windows Server. 
 
-You do not need admin rights unless you are installing on Windows Server. 
-
-To use IAP Desktop, you'll also need:
+To use IAP Desktop, you also need:
 
 * A [Google Cloud project](https://cloud.google.com/resource-manager/docs/creating-managing-projects). 
   If you are a **Project Owner** of the project, you have all permissions needed to use IAP Desktop. Otherwise, you need a combination of the following roles:
@@ -31,34 +30,47 @@ To use IAP Desktop, you'll also need:
 
 To install IAP Desktop on your computer, follow these steps:
 
-1. Double-click the downloaded installer package
+1. [Download the latest installer package](https://github.com/GoogleCloudPlatform/iap-desktop/releases/latest/download/IapDesktop.msi).
+1. Double-click the downloaded `IapDesktop.msi` file to start the installation:
 
    ![Start installer](images/01-installer.png)
 
-1. Follow the instructions of the installer. Once you reach the 
-   **Completed IAP Desktop Setup Wizard** step, click **Finish** to launch IAP Desktop:
+1. If you agree to the [Apache 2.0 license](https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/LICENSE.txt),
+   click **Install**. 
+1. After the installation completes, click **Finish** to launch IAP Desktop:
 
    ![Finish installer](images/02-installer.png)
 
-## Connecting to your Google Cloud project
+## Connecting to Google Cloud
 
 You now set up IAP Desktop for first use:
 
-1. On the Sign-in dialog, click **Sign in with Google**:
+1. On the Sign-in dialog, click **Sign in**:
 
    ![Sign in](images/03-signin.png)
 
-1. Follow the instructions in the browser to authorize IAP Desktop to access your Google Cloud project. 
-1. In the **Add project** dialog, select the Google Cloud project that contains the instances that
-   yout want to connect to, then click **Add project**.
+   A web browser window opens.
+
+1. Sign in with your Google user account.
+1. On the **IAP Desktop wants to access your Google account** screen,
+   allow IAP Desktop to _See, edit, configure, and delete your Google Cloud data_ by setting
+   the checkbox to **enabled**:
+
+   ![Consent screen](images/03-consent.png)
+
+   IAP Desktop requires this [scope](https://developers.google.com/identity/protocols/oauth2/scopes) to
+   access your Google Cloud projects, and to use IAP TCP forwarding.
+
+1. Click **Continue** to complete the sign-in.
+1. In the **Add project** dialog, select your Google Cloud projectand click **Add project**.
 
    ![Select project](images/04-pick-project.png)
 
-1. Notice that the project and all Windows VM instances are added to the **Project Explorer**
-   window:
+   The **Project Explorer** now shows the project and all VM instances that the project contains:
 
-   ![Select project](images/05-explorer.png)
+   ![Project Explorer](images/05-explorer.png)
 
+1.  Optionally, click **File > Add project** in the menu to add additional projects.
 
 This completes the installation of IAP Desktop. 
 
