@@ -56,4 +56,4 @@ By default, IAP Desktop uses a 3072 bit RSA key pair for SSH public key authenti
 
 If you've configured IAP Desktop to use an HTTP proxy server that requires authentication,
 then the proxy credentials are stored in the _current user_ part of the Windows registry. 
-Like the OAuth refresh token, the password usencrypted by using the DPAPI before storage.
+Like the OAuth refresh token, the password is encrypted by using the DPAPI before storage.
