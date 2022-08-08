@@ -19,7 +19,9 @@ You can permanently change the DisableUserInstalls policy by editing the local g
 
 1.  In the Group Policy Editor navigate to **Computer Configuration > Administrative Templates > Windows Components > Windows Installer**
 2.  In the right pane, double-click **Prohibit User Installs**
-3.  Click **Disabled** (to enable installations) or **Enabled** (to disable installations)
+3.  In the **Prohibit User Installs** dialog, configure the following settings:
+    *   **Prohibit User Installs**: **Enabled**
+    *   **User install behavior**: **Allow user installs**
 4.  Click **OK** and close the Group Policy Editor
 5.  Retry the installation.
 
