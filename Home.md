@@ -1,15 +1,13 @@
-![IAP Desktop](images/Artwork.png)
-
 IAP Desktop is a Windows application that allows you to manage multiple Remote Desktop and SSH connections 
 to VM instances that run on Google Cloud. 
 
-IAP Desktop uses [Identity-Aware-Proxy TCP tunneling](https://cloud.google.com/iap/docs/tcp-forwarding-overview) to 
+## Overview
+
+IAP Desktop uses 
+[Identity-Aware-Proxy TCP tunneling](https://cloud.google.com/iap/docs/tcp-forwarding-overview) to 
 connect to VM instances, combining the convenience of a Remote
-Desktop connection manager with the advantages of Identity-Aware-Proxy.
+Desktop connection manager with the security and flexibility of Identity-Aware-Proxy:
 
-## Security
-
-Using RDP over a Cloud IAP TCP forwarding has several key advantages:
 
 * You can connect from anywhere, not only from selected networks.
 * You can connect to VM instance that do not have a public IP address or NAT access to the internet.
@@ -19,27 +17,26 @@ Using RDP over a Cloud IAP TCP forwarding has several key advantages:
   [Cloud IAM](https://cloud.google.com/iap/docs/using-tcp-forwarding#configuring_access_and_permissions).
 * You do not need to expose SSH or RDP over the public internet. 
 
-![Architecture](https://cloud.google.com/iap/images/iap-tcp-forwarding-diagram.png)
+![Screenshot of IAP Desktop](/GoogleCloudPlatform/iap-desktop/raw/master/doc/images/iapdesktop-animated-800.gif)
 
-## Convenience
 
-IAP Desktop also provides a number of additional features 
-that make working with Windows VMs on Google Cloud more convinient:
 
-* _Generate Windows logon credentials_ 
-  lets you [generate credentials for a Windows VM instance](https://cloud.google.com/compute/docs/instances/windows/creating-passwords-for-windows-instances). The credentials are encrypted by using the [Windows Data Protection API](https://en.wikipedia.org/wiki/Data_Protection_API) (DPAPI) and stored in the _current user_ part of the Windows registry.
-* _Show serial port output_ tails the [serial port output](https://cloud.google.com/compute/docs/instances/viewing-serial-port-output)
-  of an instance. This feature allows you to observe the boot process or analyze startup issues.
-* _Open in Cloud Console_ takes you to the instance details in the Cloud Console.
-* _Show event log_ lets you view events related to VM lifecycle and access from within IAP Desktop.
+## Learn more about IAP Desktop
 
-## How-to guides
+* [Setting up IAP-Desktop](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Installation)
+* [Connecting to Windows VMs](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-instances)
+* [Connecting to Linux VMs](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-linux-instances)
+* [Connecting to VM instances from within a web browser](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Browser-Integration)
+* [Viewing instance details](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Viewing-instance-details)
+* [Viewing instance activity](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Viewing-instance-activity)
+* [Analyzing VM instance usage](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Analyzing-usage)
+* [Managing IAP Desktop using group policies](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Managing-IAP-Desktop-using-group-policies)
+* [Troubleshooting](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Troubleshooting)
 
-* [Setting up IAP-Desktop](Installation)
-* [Connecting to Windows VMs](Connecting-to-instances)
-* [Connecting to Linux VMs](Connecting-to-linux-instances)
-* [Connecting to VMs from within a web browser](Browser-Integration)
-* [Viewing instance details](Viewing-instance-details)
-* [Viewing instance activity](Viewing-instance-activity)
-* [Analyzing VM instance usage](Analyzing-usage)
-* [Troubleshooting](Troubleshooting)
+
+
+
+_IAP Desktop is an open-source project and not an officially supported Google product._
+
+_All files in this repository are under the
+[Apache License, Version 2.0](LICENSE.txt) unless noted otherwise._
