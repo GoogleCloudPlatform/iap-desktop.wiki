@@ -18,11 +18,18 @@ You can sidestep the DisableUserInstalls policy by launching the installer as an
 You can permanently change the DisableUserInstalls policy by editing the local group policy on the server:
 
 1.  In the Group Policy Editor navigate to **Computer Configuration > Administrative Templates > Windows Components > Windows Installer**
-2.  In the right pane, double-click **Prohibit User Installs**
-3.  In the **Prohibit User Installs** dialog, configure the following settings:
-    *   **Prohibit User Installs**: **Enabled**
-    *   **User install behavior**: **Allow user installs**
-4.  Click **OK** and close the Group Policy Editor
+2.  Open the **Prohibit User Installs** policy and configure the following settings:
+    
+    +    **Status**: **Enabled**
+    +    **User install behavior**: **Allow user installs**
+    
+    Click **OK**.
+3.  Open the **Turn off Windows Installer** policy and configure the following settings:
+    
+    +    **Status**: **Enabled**
+    +    **Disable Windows Installer**: **Never**
+    
+    Click **OK**.
 5.  Retry the installation.
 
 **Performing an administrative installation**:
