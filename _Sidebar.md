@@ -9,7 +9,6 @@
 * [Managing profiles](Managing-profiles)
 * [Viewing instance details](Viewing-instance-details)
 * [Viewing instance activity](Viewing-instance-activity)
-* [Analyzing VM instance usage](Analyzing-usage)
 * [Using group policies](Managing-IAP-Desktop-using-group-policies)
 * [Troubleshooting](Troubleshooting)
 
