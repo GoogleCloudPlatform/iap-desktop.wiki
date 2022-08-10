@@ -1,3 +1,6 @@
+> **Note**: This functionality has been removed in IAP Desktop 2.30 and is now available as a separate tool, [License Tracker](https://github.com/GoogleCloudPlatform/gce-license-tracker).
+
+
 You can use IAP Desktop to analyze your usage of VM instances and sole-tenant nodes by using IAP Desktop.
 
 Analyzing usage of VMs and sole-tenant nodes provides insights often required for effectively reporting 
