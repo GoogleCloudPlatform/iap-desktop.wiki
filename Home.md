@@ -1,42 +1,66 @@
-IAP Desktop is a Windows application that allows you to manage multiple Remote Desktop and SSH connections 
-to VM instances that run on Google Cloud. 
+IAP Desktop is a Remote Desktop and SSH client that lets you connect to your Google Cloud VM instances from anywhere.
 
-## Overview
+## Connect to Windows VMs with Remote Desktop
 
-IAP Desktop uses 
-[Identity-Aware-Proxy TCP tunneling](https://cloud.google.com/iap/docs/tcp-forwarding-overview) to 
-connect to VM instances, combining the convenience of a Remote
-Desktop connection manager with the security and flexibility of Identity-Aware-Proxy:
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/RemoteDesktop_350.gif?_=1' align='right'>
+
+IAP Desktop is a [full-featured Remote Desktop client](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-instances) that lets you:
+
+*   Use multiple Remote Desktop sessions at the same time
+*   Switch between full-screen and tabbed Remote Desktop sessions
+*   Upload and download files
+
+To help you authenticate to Windows VMs, IAP Desktop can:
+
+*   Automatically generate Windows credentials by using the Compute Engine guest agent environment
+*   Encrypt and store your Windows credentials locally
+
+Learn more about...
+
+* [Setting up IAP-Desktop](Installation)
+* [Connecting to Windows VMs](Connecting-to-instances)
+* [Connecting to Windows VMs from within a web browser](Browser-Integration)
+* [Required IAM roles](Roles)
+
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/pix.gif' width='100%' height='1'>
+
+## Connect to Linux VMs with SSH
+
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/SSH_350.gif?_=1' align='right'>
+
+IAP Desktop [includes an SSH client and terminal](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-linux-instances) so that you can:
+
+*   Use multiple SSH sessions in parallel, and switch between them using tabs
+*   Upload and download files using SFTP
+
+To help you authenticate to Linux VMs, IAP Desktop can:
+
+*   Automatically create and publish SSH keys to [OS Login](https://cloud.google.com/compute/docs/oslogin) or [metadata](https://cloud.google.com/compute/docs/connect/add-ssh-keys#metadata)
+*   Use OS Login [2-factor authentication](https://cloud.google.com/compute/docs/oslogin/set-up-oslogin)
+*   Store our SSH keys locally using Windows CNG
+
+Learn more about...
+* [Setting up IAP-Desktop](Installation)
+* [Connecting to Linux VMs](Connecting-to-linux-instances)
+* [Required IAM roles](Roles)
+
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/pix.gif' width='100%' height='1'>
 
 
-* You can connect from anywhere, not only from selected networks.
-* You can connect to VM instance that do not have a public IP address or NAT access to the internet.
-* Because the TCP forwarding tunnel is established over HTTPS, you can connect even if your workstation
-  is behind a corporate firewall or proxy.
-* You can control who should be allowed to connect to a VM in a fine-grained manner by using 
-  [Cloud IAM](https://cloud.google.com/iap/docs/using-tcp-forwarding#configuring_access_and_permissions).
-* You do not need to expose SSH or RDP over the public internet. 
+## Manage VMs across projects
 
-![Screenshot of IAP Desktop](/GoogleCloudPlatform/iap-desktop/raw/master/doc/images/iapdesktop-animated-800.gif)
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/Manage_350.gif?_=1' align='right'>
 
+IAP Desktop gives you a consolidated view of your VMs and lets you:
 
-
-## Learn more about IAP Desktop
-
-* [Setting up IAP-Desktop](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Installation)
-* [Connecting to Windows VMs](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-instances)
-* [Connecting to Linux VMs](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Connecting-to-linux-instances)
-* [Connecting to VM instances from within a web browser](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Browser-Integration)
-* [Viewing instance details](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Viewing-instance-details)
-* [Viewing instance activity](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Viewing-instance-activity)
-* [Analyzing VM instance usage](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Analyzing-usage)
-* [Managing IAP Desktop using group policies](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Managing-IAP-Desktop-using-group-policies)
-* [Troubleshooting](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Troubleshooting)
+*   Connect to VMs across multiple projects and Google Cloud organizations
+*   [View diagnostics information](https://github.com/GoogleCloudPlatform/iap-desktop/wiki/Viewing-instance-activity)
+    such as logs and serial port output
+*   Perform common operations such as starting or stopping VMs
 
 
+Learn more about...
+* [Viewing instance details](Viewing-instance-details)
+* [Viewing instance activity](Viewing-instance-activity)
 
-
-_IAP Desktop is an open-source project and not an officially supported Google product._
-
-_All files in this repository are under the
-[Apache License, Version 2.0](LICENSE.txt) unless noted otherwise._
+<img src='https://github.com/GoogleCloudPlatform/iap-desktop/blob/master/doc/images/pix.gif' width='100%' height='1'>
