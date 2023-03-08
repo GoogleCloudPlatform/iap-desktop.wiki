@@ -4,7 +4,7 @@ To install IAP Desktop, you need:
 
 * Windows 8, Windows Server 2012 or higher
 * Internet access (at least to Google APIs), either directly, via NAT, or via an HTTP proxy
-* You do not need admin rights unless you are installing on Windows Server. 
+* You do not need admin rights [unless you are installing on Windows Server](Troubleshooting#you-need-administrative-privileges-to-install-iap-desktop-on-windows-server). 
 
 To use IAP Desktop, you also need:
 
