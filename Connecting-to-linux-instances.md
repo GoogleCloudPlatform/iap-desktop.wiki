@@ -20,7 +20,7 @@ To customize the connection settings, you can use the **Connection Settings** to
 
     ![Connection settings](images/Connection-Settings-SSH.png)
 
-    **Note**: If you specify a setting
+    If you specify a setting
     that deviates from the default, it is shown in bold typeface.
 
 Instead of customizing settings for each VM instance individually, you can also specify settings that apply to 

@@ -5,13 +5,14 @@ You can launch IAP Desktop from within a web browser by using `iap-rdp:///` link
 To enable the feature, do the following:
 
 * Open IAP Desktop.
-* Ensure that **Options** > **Associate with 'iap-rdp:///' links** is checked.
+* Go to **Tools > Options**
+* On the **General** tab, set **Allow launching IAP Desktop from a web browser** to **enabled**.
 
 By default, the feature is turned off.
 
 ## URL format
 
-IAP Desktop supports the following URL format for `iap-rdp:///` links:
+IAP Desktop supports the following format for `iap-rdp:///` URLs:
 
 ```
 iap-rdp:///project-id/zone-id/instance-name
