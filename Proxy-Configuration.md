@@ -41,7 +41,6 @@ permits HTTPS communication to the following domains:
 * `https://oslogin.googleapis.com`
 * `https://cloudresourcemanager.googleapis.com`
 * `https://logging.googleapis.com`
-* `https://storage.googleapis.com`
 
 The IAP TCP forwarding tunnels that IAP Desktop uses to create SSH and RDP connections
 use WebSockets. Make sure that your proxy server permits WebSocket communication to the following domain:
