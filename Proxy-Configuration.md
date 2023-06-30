@@ -36,6 +36,7 @@ certificate store.
 To let IAP Desktop communicate with Google Cloud APIs, make sure that your proxy server 
 permits HTTPS communication to the following domains:
 
+* `https://oauth2.googleapis.com`
 * `https://openidconnect.googleapis.com`
 * `https://compute.googleapis.com`
 * `https://oslogin.googleapis.com`
@@ -60,11 +61,11 @@ Google APIs and for IAP TCP forwarding. mTLS is not compatible with SSL inspecti
 
 To use Endpoint Verification, exclude the following domains from SSL inspection.
 
+* `https://oauth2.mtls.googleapis.com`
 * `https://compute.mtls.googleapis.com`
 * `https://oslogin.mtls.googleapis.com`
 * `https://cloudresourcemanager.mtls.googleapis.com`
 * `https://logging.mtls.googleapis.com`
-* `https://storage.mtls.googleapis.com`
 * `https://mtls.tunnel.cloudproxy.app`
 
 **Note**: If you use Squid, you can exclude domains from inspection by 
