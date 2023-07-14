@@ -18,5 +18,6 @@
 * [Command line options](Command-Line-Options)
 * [Required IAM roles](Roles)
 * [Proxy configuration](Proxy-Configuration)
+* [Client application configuration](Client-application-configuration)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Privacy & Security](Privacy)
