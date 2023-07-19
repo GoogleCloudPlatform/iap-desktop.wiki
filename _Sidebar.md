@@ -5,6 +5,7 @@
 * [Setting up IAP-Desktop](Installation)
 * [Connecting to Windows VMs](Connecting-to-instances)
 * [Connecting to Linux VMs](Connecting-to-linux-instances)
+* [Connecting to SQL Server](Connecting-to-SQL-Server)
 * [Connecting to VMs from within a web browser](Browser-Integration)
 * [Managing profiles](Managing-profiles)
 * [Viewing instance details](Viewing-instance-details)
