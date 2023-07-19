@@ -1,3 +1,13 @@
+<details>
+<summary><b>Prerequisites</b></summary>
+
+To follow the steps in this guide, make sure that you meet the following prerequisites:
+
+<ul>
+ <li>You <a href='https://cloud.google.com/iap/docs/using-tcp-forwarding#create-firewall-rule'>created a firewall rule</a> that allows IAP to connect to port <code>22</code> of your Linux VM.</li>
+</ul>
+</details>
+
 To connect to a Linux VM by using SSH, do the following:
 
 1. In the **Project Explorer** tool window, right-click a VM instance and select **Connect**:
