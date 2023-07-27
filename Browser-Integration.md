@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Connect to VMs from within a web browser](https://googlecloudplatform.github.io/iap-desktop/connect-by-url/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 You can launch IAP Desktop from within a web browser by using `iap-rdp:///` links. 
 
 ## Prerequisites

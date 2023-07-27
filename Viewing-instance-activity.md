@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Event log window](https://googlecloudplatform.github.io/iap-desktop/toolwindow-eventlog/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 You can analyze activity by viewing the serial port output and instance lifecycle events
 of an instance.
 

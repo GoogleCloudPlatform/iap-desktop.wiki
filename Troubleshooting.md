@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Troubleshoot common issues](https://googlecloudplatform.github.io/iap-desktop/troubleshooting/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 ## Remote Desktop
 
 ### "You need administrative privileges to install IAP Desktop on Windows Server"

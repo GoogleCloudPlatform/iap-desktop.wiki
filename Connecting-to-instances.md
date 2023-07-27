@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Connect to a Windows VM](https://googlecloudplatform.github.io/iap-desktop/connect-windows/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 <details>
 <summary><b>Prerequisites</b></summary>
 

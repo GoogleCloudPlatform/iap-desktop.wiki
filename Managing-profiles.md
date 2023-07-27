@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Create profiles](https://googlecloudplatform.github.io/iap-desktop/create-profiles/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 If you have move than one Google account, you can use profiles to switch between your Google accounts. For each profile,
 IAP Desktop maintains a separate set of settings.
 

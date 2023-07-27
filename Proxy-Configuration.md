@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Proxy Configuration](https://googlecloudplatform.github.io/iap-desktop/proxy-configuration/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 You can configure IAP Desktop to use a proxy server to access Google Cloud APIs.
 
 IAP Desktop supports 3 ways to configure proxy server settings:

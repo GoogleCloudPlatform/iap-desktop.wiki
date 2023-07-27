@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Configure IAP in your project](https://googlecloudplatform.github.io/iap-desktop/setup-iap/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 The IAM roles required to use IAP Desktop depend on the feature set that you use.
 
 _Note: You can use custom roles instead of predefined IAM roles._

@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Client application configuration](https://googlecloudplatform.github.io/iap-desktop/client-application-configuration/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 You can register custom client applications by creating an _IAP Application Protocol Configuration_ (IAPC) file. An
 IAPC file defines the following:
 

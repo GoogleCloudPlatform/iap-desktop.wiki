@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Overview](https://googlecloudplatform.github.io/iap-desktop/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 IAP Desktop is a Remote Desktop and SSH client that lets you connect to your Google Cloud VM instances from anywhere.
 
 

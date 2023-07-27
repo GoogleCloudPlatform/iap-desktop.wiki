@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Use group policies to manage IAP Desktop](https://googlecloudplatform.github.io/iap-desktop/group-policies/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 You can centrally manage IAP Desktop by using Active Directory
 [Group Policies](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)).
 

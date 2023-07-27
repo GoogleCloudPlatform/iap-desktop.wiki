@@ -1,3 +1,5 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Keyboard shortcuts](https://googlecloudplatform.github.io/iap-desktop/keyboard-shortcuts/) on the IAP Desktop documentation page.<br><br>|
+| --- |
 
 
 ## Window management

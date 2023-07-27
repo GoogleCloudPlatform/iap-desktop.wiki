@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Install IAP Desktop](https://googlecloudplatform.github.io/iap-desktop/install/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 ## Installation
 
 ### Do I need to install anything on the VM instance before I can connect?

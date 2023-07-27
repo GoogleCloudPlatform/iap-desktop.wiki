@@ -1,3 +1,7 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Command Line Options](https://googlecloudplatform.github.io/iap-desktop/command-line-options/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
+
 IAP Desktop supports the following command line options:
 
 | Switch | Synopsis |

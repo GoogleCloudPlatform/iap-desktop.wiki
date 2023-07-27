@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Privacy & security](https://googlecloudplatform.github.io/iap-desktop/security/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 ## Usage of Google APIs
 
 IAP Desktop accesses Google Cloud Platform to:

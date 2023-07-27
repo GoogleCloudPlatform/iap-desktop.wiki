@@ -1,3 +1,6 @@
+| <br>:memo: This Wiki page has moved.<br><br> For the latest content, see [Instance properties window](https://googlecloudplatform.github.io/iap-desktop/toolwindow-instance-properties/) on the IAP Desktop documentation page.<br><br>|
+| --- |
+
 You can inspect a VM instance by using the **Instance details** tool window
 
 1. In the **Project Explorer** tool window, right-click a VM instance and select **Show details**
